@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "glyphshift",
+  "version": "${version}",
+  "name": "GlyphShift",
+  "description": "Client-side font studio with 60 coordinated bitmap presets and independent digit, Cyrillic and Latin selectors.",
+  "authors": ["GlyphShift Team"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.wwoqkx.glyphshift.GlyphShiftClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
